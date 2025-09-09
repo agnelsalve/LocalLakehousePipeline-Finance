@@ -1,0 +1,9 @@
+pandas
+numpy
+pyarrow
+duckdb
+prefect
+yfinance
+pandas-datareader
+streamlit
+plotly

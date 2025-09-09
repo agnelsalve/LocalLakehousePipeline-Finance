@@ -1,0 +1,11 @@
+tickers: ["SPY", "AAPL", "MSFT", "GOOGL"]
+start: "2018-01-01"
+end: null   # null = today
+fred_series:
+  - "FEDFUNDS"   # Federal Funds Effective Rate
+portfolio:
+  weights:  # simple equal weight by default
+    SPY: 0.25
+    AAPL: 0.25
+    MSFT: 0.25
+    GOOGL: 0.25
