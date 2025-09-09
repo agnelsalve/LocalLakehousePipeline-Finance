@@ -65,6 +65,9 @@ duckdb data/warehouse/finance.duckdb -c "SELECT * FROM portfolio_gold LIMIT 10;"
 ```bash
 streamlit run dashboard/analytics_app.py
 ```
+<img width="1918" height="1020" alt="image" src="https://github.com/user-attachments/assets/07d96497-6ff1-43fa-9c5c-1e9c13aec28a" />
+
+
 
 ---
 
